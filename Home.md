@@ -3,9 +3,7 @@
 ***
 + 使用test-browser
     + [快速入门指南（Quick Start Guide）](/chenxijywc/test-browser/wiki/quick-start-guide.md)
-        + [快速入门指南（Quick Start Guide）](/Using-WebPagetest/quick-start-guide.md)
-            1. [快速入门指南（Quick Start Guide）](/Using-WebPagetest/quick-start-guide.md)
-            2. [快速入门指南（Quick Start Guide）](/Using-WebPagetest/quick-start-guide.md)
+        + [[quick-start-guide]]
     + [指标（Metrics）](/Using-WebPagetest/metrics.md)
         + [首屏展现平均值（Speed Index）](/Using-WebPagetest/metrics-speed-index.md)
     + [结果代码（Result Codes）](/Using-WebPagetest/result-codes.md)
